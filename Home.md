@@ -1,6 +1,6 @@
 MacStroke
 ================================
-[中文版 English Version](https://github.com/mtjo/MacStroke/blob/master/README.md)
+[English Version](https://github.com/mtjo/MacStroke/blob/master/README_en.md)
 
 ![MacStroke](https://github.com/mtjo/MacStroke/raw/release/logo.png)
 
@@ -18,13 +18,16 @@ macOS上一款高度可配置的全局鼠标手势软件。
 ![预设手势说明](https://github.com/mtjo/MacStroke/raw/release/MacStroke.gif)
 
 
-### 下载
-[MacStroke-1.0.6.zip](https://github.com/mtjo/MacStroke/releases/download/1.0.6/MacStroke-1.0.6.zip)
+### 下载安装
+[MacStroke](https://github.com/mtjo/MacStroke/releases/latest)
 
 ### 反馈
 [反馈BUG&建义](https://github.com/mtjo/MacStroke/issues)
 
-
+### 软件实用的话就分享给你的亲朋好友,顺便帮点一下 star 和 fork (把软件发到 homebrew 有硬性要求)
+### 软件实用的话就分享给你的亲朋好友,顺便帮点一下 star 和 fork (把软件发到 homebrew 有硬性要求)
+### 软件实用的话就分享给你的亲朋好友,顺便帮点一下 star 和 fork (把软件发到 homebrew 有硬性要求)
+![homebrew](https://github.com/mtjo/MacStroke/raw/master/homebrew.png)
 
 Power by [![mtjo](https://github.com/mtjo/MacStroke/raw/release/logo-mtjo.png)](http://mtjo.net)
 
